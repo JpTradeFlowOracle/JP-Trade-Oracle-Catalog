@@ -6,6 +6,7 @@ JP-Trade-Oracleの購入者向け商品カタログです。
 
 - [Product Catalog v1 (Markdown)](PRODUCT_CATALOG_V1.md)
 - [Product Catalog v1 (JSON)](product_catalog_v1.json)
+- [Buyer Integration Guide v1](BUYER_INTEGRATION_GUIDE_V1.md)
 
 ## Catalog Scope
 

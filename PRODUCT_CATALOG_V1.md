@@ -1,6 +1,7 @@
 # JP-Trade-Oracle Buyer Catalog v1
 
 Integration instructions: [Buyer Integration Guide v1](BUYER_INTEGRATION_GUIDE_V1.md)
+Response details: [Buyer Response Reference v1](BUYER_RESPONSE_REFERENCE_V1.md)
 
 価格は既存の共通設定 `CHARGE_AMOUNT` / `X402_PRICE` に従います。実決済・Settlementの検証は未実施です。
 

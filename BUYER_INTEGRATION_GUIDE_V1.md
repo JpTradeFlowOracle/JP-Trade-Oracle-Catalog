@@ -80,6 +80,9 @@ claim that real payment or settlement has been verified in this project.
 
 ## Response and Limitations
 
+For field-level JSON structures, data types, nullability, units, and
+product-specific Response examples, see [Buyer Response Reference v1](BUYER_RESPONSE_REFERENCE_V1.md).
+
 - MIA responses contain the MIA Service Signal and `research_metadata`.
 - MIA signals compare industry sales-revenue YoY with total CPI YoY and apply
   the USD/JPY YoY adjustment. They are not service prices, direct costs,
